@@ -26,7 +26,7 @@ AI_BOTS = [
 ]
 
 DEFAULT_HEADERS = {
-    "User-Agent": "GEO-Search-Auditor/0.1 (+https://github.com/yourusername/geo-search-auditor)"
+    "User-Agent": "GEO-Search-Auditor/0.1 (+https://github.com/congkiemsoatdibopth/geo-search-auditor)"
 }
 
 
