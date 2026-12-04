@@ -27,7 +27,7 @@ uv pip install -e .
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/geo-search-auditor.git
+git clone https://github.com/congkiemsoatdibopth/geo-search-auditor.git
 cd geo-search-auditor
 pip install -r requirements.txt
 ```
